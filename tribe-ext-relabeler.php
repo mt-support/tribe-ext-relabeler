@@ -108,6 +108,12 @@ class Main extends Tribe__Extension {
 		add_filter( 'tribe_organizer_label_singular_lowercase', [ $this, 'get_organizer_single_lowercase' ] );
 		add_filter( 'tribe_organizer_label_plural', [ $this, 'get_organizer_plural' ] );
 		add_filter( 'tribe_organizer_label_plural_lowercase', [ $this, 'get_organizer_plural_lowercase' ] );
+
+		// Series (Events Calendar Pro).
+		add_filter( 'tribe_series_label_singular', [ $this, 'get_series_single' ] );
+		add_filter( 'tribe_series_label_singular_lowercase', [ $this, 'get_series_single_lowercase' ] );
+		add_filter( 'tribe_series_label_plural', [ $this, 'get_series_plural' ] );
+		add_filter( 'tribe_series_label_plural_lowercase', [ $this, 'get_series_plural_lowercase' ] );
 	}
 
 	/**
@@ -308,5 +314,49 @@ class Main extends Tribe__Extension {
 	 */
 	public function get_organizer_plural_lowercase( $label ) {
 		return $this->get_label( 'label_organizer_plural_lowercase',  $label );
+	}
+
+	/**
+	 * Gets the label
+	 *
+	 * @param $label string
+	 *
+	 * @return string
+	 */
+	public function get_series_single( $label ) {
+		return $this->get_label( 'label_series_single', $label );
+	}
+
+	/**
+	 * Gets the label
+	 *
+	 * @param $label string
+	 *
+	 * @return string
+	 */
+	public function get_series_single_lowercase( $label ) {
+		return $this->get_label( 'label_series_single_lowercase', $label );
+	}
+
+	/**
+	 * Gets the label
+	 *
+	 * @param $label string
+	 *
+	 * @return string
+	 */
+	public function get_series_plural( $label ) {
+		return $this->get_label( 'label_series_plural', $label );
+	}
+
+	/**
+	 * Gets the label
+	 *
+	 * @param $label string
+	 *
+	 * @return string
+	 */
+	public function get_series_plural_lowercase( $label ) {
+		return $this->get_label( 'label_series_plural_lowercase', $label );
 	}
 }

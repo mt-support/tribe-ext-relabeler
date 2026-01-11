@@ -203,6 +203,34 @@ if ( ! class_exists( Settings::class ) ) {
 					'tooltip'         => esc_html__( 'Lowercase plural label for Organizers.', 'tribe-ext-relabeler' ),
 					'validation_type' => 'html',
 				],
+				'label_series_single' => [
+					'type'            => 'text',
+					'label'           => esc_html__( 'Series', 'tribe-events-calendar-pro' ),
+					'default'         => esc_attr__( 'Series', 'tribe-events-calendar-pro' ),
+					'tooltip'         => esc_html__( 'Singular label for Series (Events Calendar Pro).', 'tribe-ext-relabeler' ),
+					'validation_type' => 'html',
+				],
+				'label_series_single_lowercase' => [
+					'type'            => 'text',
+					'label'           => esc_html__( 'series', 'tribe-events-calendar-pro' ),
+					'default'         => esc_attr__( 'series', 'tribe-events-calendar-pro' ),
+					'tooltip'         => esc_html__( 'Lowercase singular label for Series (Events Calendar Pro).', 'tribe-ext-relabeler' ),
+					'validation_type' => 'html',
+				],
+				'label_series_plural' => [
+					'type'            => 'text',
+					'label'           => esc_html__( 'Series', 'tribe-events-calendar-pro' ),
+					'default'         => esc_attr__( 'Series', 'tribe-events-calendar-pro' ),
+					'tooltip'         => esc_html__( 'Plural label for Series (Events Calendar Pro).', 'tribe-ext-relabeler' ),
+					'validation_type' => 'html',
+				],
+				'label_series_plural_lowercase' => [
+					'type'            => 'text',
+					'label'           => esc_html__( 'series', 'tribe-events-calendar-pro' ),
+					'default'         => esc_attr__( 'series', 'tribe-events-calendar-pro' ),
+					'tooltip'         => esc_html__( 'Lowercase plural label for Series (Events Calendar Pro).', 'tribe-ext-relabeler' ),
+					'validation_type' => 'html',
+				],
 			];
 
 			$fields = [];
